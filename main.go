@@ -10,14 +10,14 @@ type contactInfo struct {
 type person struct {
 	givenName  string
 	familyName string
-	contact    contactInfo
+	contactInfo
 }
 
 func main() {
 	john := person{
 		givenName:  "John",
 		familyName: "Doe",
-		contact: contactInfo{
+		contactInfo: contactInfo{
 			email:   "john.doe@gmail.com",
 			zipCode: "00-000",
 		},
