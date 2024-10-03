@@ -22,5 +22,16 @@ func main() {
 			zipCode: "00-000",
 		},
 	}
-	fmt.Printf("%+v", john)
+
+	johnPointer := &john
+	johnPointer.updateGivenName("Johnny")
+	john.print()
+}
+
+func (p *person) updateGivenName(newGivenName string) {
+	(*p).givenName = newGivenName
+}
+
+func (p person) print() {
+	fmt.Printf("%+v", p)
 }
