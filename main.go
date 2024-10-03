@@ -23,8 +23,7 @@ func main() {
 		},
 	}
 
-	johnPointer := &john
-	johnPointer.updateGivenName("Johnny")
+	john.updateGivenName("Johnny")
 	john.print()
 }
 
